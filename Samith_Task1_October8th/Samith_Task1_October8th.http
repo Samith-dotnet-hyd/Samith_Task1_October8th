@@ -1,0 +1,6 @@
+@Samith_Task1_October8th_HostAddress = http://localhost:5002
+
+GET {{Samith_Task1_October8th_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
